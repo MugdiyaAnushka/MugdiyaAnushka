@@ -1,4 +1,4 @@
-💫 Hi 👋, I'm Anushka Mugdiya
+💫 Hi 👋, I'm Anushka Mugdiya!
 
 A passionate Computer Engineering student || Data Science & AI Enthusiast || Full-Stack Learner from India 🇮🇳
 
